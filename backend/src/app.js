@@ -20,6 +20,8 @@ const adminRoutes =
 require("./routes/adminRoutes");
 const reportRoutes =
 require("./routes/reportRoutes");
+const pollRoutes =
+require("./routes/pollRoutes");
 
 
 const app = express();
@@ -104,6 +106,14 @@ app.use(
     "/api/reports",
 
     reportRoutes
+
+);
+
+app.use(
+
+    "/api/polls",
+
+    pollRoutes
 
 );
 
