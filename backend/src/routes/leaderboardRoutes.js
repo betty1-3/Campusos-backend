@@ -27,7 +27,7 @@ router.post(
 
     authorizeRoles(
 
-        "Admin"
+        "Faculty"
 
     ),
 
@@ -53,7 +53,7 @@ router.put(
 
     authorizeRoles(
 
-        "Admin"
+        "Faculty"
 
     ),
 
@@ -61,7 +61,21 @@ router.put(
 
 );
 
+router.delete(
 
+    "/:id",
+
+    protect,
+
+    authorizeRoles(
+
+        "Faculty"
+
+    ),
+
+    deleteLeaderboard
+
+);
 
 
 module.exports = router;

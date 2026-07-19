@@ -13,9 +13,7 @@ if(
 
     req.user.role==="Faculty"
 
-    ||
 
-    req.user.role==="Admin"
 
 
 
