@@ -12,8 +12,7 @@ const{
 
     createLeaderboard,
     getLeaderboard,
-    updateLeaderboard,
-    deleteLeaderboard
+    updateLeaderboard
     
 
 }=require("../controllers/leaderboardController");
@@ -62,21 +61,7 @@ router.put(
 
 );
 
-router.delete(
 
-    "/:id",
-
-    protect,
-
-    authorizeRoles(
-
-        "Faculty"
-
-    ),
-
-    deleteLeaderboard
-
-);
 
 
 module.exports = router;
