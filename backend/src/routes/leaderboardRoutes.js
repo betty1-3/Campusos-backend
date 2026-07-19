@@ -13,6 +13,7 @@ const{
     createLeaderboard,
     getLeaderboard,
     updateLeaderboard,
+    deleteLeaderboard
     
 
 }=require("../controllers/leaderboardController");
