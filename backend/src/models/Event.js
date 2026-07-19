@@ -54,7 +54,39 @@ const eventSchema = new mongoose.Schema(
 
             required:true
 
+        },
+
+        participants:[
+
+    {
+
+        user:{
+
+            type:mongoose.Schema.Types.ObjectId,
+
+            ref:"User"
+
+        },
+
+        mode:{
+
+            type:String,
+
+            enum:[
+
+                "Online",
+
+                "In Person"
+
+            ],
+
+            required:true
+
         }
+
+    }
+
+],
 
     },
 
