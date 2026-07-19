@@ -13,7 +13,8 @@ const{
     getAllMembers,
     getSingleMember,
     updateMember,
-    deleteMember
+    deleteMember,
+    getClubMembers
 
 }=require("../controllers/memberController");
 
@@ -67,6 +68,14 @@ router.delete(
     ),
 
     deleteMember
+
+);
+
+router.get(
+
+    "/club/:club",
+
+    getClubMembers
 
 );
 

@@ -15,7 +15,8 @@ const{
     getAllEvents,
     getSingleEvent,
     updateEvent,
-    deleteEvent
+    deleteEvent,
+    registerForEvent
 
 } = require("../controllers/eventController");
 
@@ -90,6 +91,26 @@ router.delete(
     ),
 
     deleteEvent
+
+);
+
+router.post(
+
+    "/register/:id",
+
+    protect,
+
+    authorizeRoles(
+
+        "member",
+
+        "lead",
+
+        "faculty"
+
+    ),
+
+    registerForEvent
 
 );
 
