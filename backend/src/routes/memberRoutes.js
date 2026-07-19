@@ -45,7 +45,7 @@ router.put(
 
     authorizeRoles(
 
-        "Faculty"
+        "faculty"
 
     ),
 
@@ -62,7 +62,7 @@ router.delete(
 
     authorizeRoles(
 
-        "Faculty"
+        "faculty"
 
     ),
 

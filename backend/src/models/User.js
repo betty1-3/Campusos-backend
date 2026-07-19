@@ -54,15 +54,15 @@ role:{
 
     enum:[
 
-        "Student",
+        "member",
 
-        "Club Lead",
+        "lead",
 
-        "Faculty"
+        "faculty"
 
     ],
 
-    default:"Student"
+    default:"member"
 
 },
 

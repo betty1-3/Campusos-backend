@@ -32,7 +32,7 @@ router.post(
 
     authorizeRoles(
 
-        "Club Lead"
+        "lead"
 
     ),
 
@@ -67,7 +67,7 @@ router.put(
 
     authorizeRoles(
 
-        "Club Lead"
+        "lead"
 
     ),
 
@@ -85,7 +85,7 @@ router.delete(
 
     authorizeRoles(
 
-        "Faculty"
+        "faculty"
 
     ),
 

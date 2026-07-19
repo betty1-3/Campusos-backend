@@ -11,7 +11,7 @@ let status = "Pending";
 
 if(
 
-    req.user.role==="Faculty"
+    req.user.role==="faculty"
 
 
 

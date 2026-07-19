@@ -10,11 +10,11 @@ const createBlog = async(req,res)=>{
 
         if(
 
-            req.user.role === "Club Lead"
+            req.user.role === "lead"
 
             ||
 
-            req.user.role === "Faculty"
+            req.user.role === "faculty"
 
 
 
